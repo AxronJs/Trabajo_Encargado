@@ -14,16 +14,17 @@ public abstract class Complemento extends ConceptoSujetoRetencion {
     public void setImpuestoEspecial(double impuestoEspecial) {
         this.impuestoEspecial = impuestoEspecial;
     }
-
+    
+    @Override
     public double calcularImporteNeto() {
 
         double neto;
-        double impuesto;
 
         neto = super.calcularImporteNeto();
-        impuesto = (getImporteBruto() * impuestoEspecial) / 100;
-        neto = neto - impuesto;
 
-        return neto;
+        double impuesto =
+            getImporteBruto() * impuestoEspecial / 100;
+
+        return neto - impuesto;
     }
 }
