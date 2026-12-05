@@ -1,6 +1,6 @@
 public class ComplementoCargo extends Complemento {
 
-    Private String cargo;
+    private String cargo;
 
     public ComplementoCargo(double importeBruto, double porcentajeRetencion, double impuestoEspecial, String cargo) {
         super(importeBruto, porcentajeRetencion, impuestoEspecial);
