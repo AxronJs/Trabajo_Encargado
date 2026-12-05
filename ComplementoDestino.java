@@ -3,11 +3,7 @@ public class ComplementoDestino extends Complemento {
     private String ciudad;
     private String sucursal;
 
-    public ComplementoDestino(double importeBruto,
-                              double porcentajeRetencion,
-                              double impuestoEspecial,
-                              String ciudad,
-                              String sucursal) {
+    public ComplementoDestino(double importeBruto, double porcentajeRetencion, double impuestoEspecial, String ciudad, String sucursal) {
 
         super(importeBruto, porcentajeRetencion, impuestoEspecial);
 
