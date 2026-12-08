@@ -26,4 +26,5 @@ public class Aplicaccion {
 
         System.out.println("=== RESUMEN DEL EMPLEADO ===");
         empleado1.mostrar();
+    }
 }
