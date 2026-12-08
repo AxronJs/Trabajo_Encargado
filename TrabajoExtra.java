@@ -35,9 +35,12 @@ public class TrabajoExtra extends ConceptoSujetoRetencion {
 
     @Override
     public double calcularImporteNeto() {
+        double resp;
+        double retencionEspecial;
         // super.calcularImporteNeto() ya devuelve el importeBruto menos la retención general
-        double retencionEspecial = (this.importeBruto * this.impuestoEspecial) / 100.0;
-       
+        resp=(this.importeBruto * this.impuestoEspecial) / 100.0;
+        retencionEspecial = resp;
         return  super.calcularImporteNeto() - retencionEspecial;
+    
     }
 }
